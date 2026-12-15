@@ -1,0 +1,10 @@
+{
+  "$comment": "The corpus's test key, for the samples beside it. Not a published witness key: it signs nothing real.",
+  "keys": [
+    {
+      "backend": "corpus",
+      "keyId": "376cda1c55a37562",
+      "publicKey": "11l5O7wTooGagnx2rbb7qKSa7gB/SfLQmS2ZuCWtLEg="
+    }
+  ]
+}

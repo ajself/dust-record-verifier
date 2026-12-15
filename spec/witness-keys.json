@@ -1,0 +1,36 @@
+{
+  "$comment": [
+    "The witness's public keys, which checkers pin to verify notes and statements offline. Each entry",
+    "is { keyId, publicKey, backend }: keyId is 16 lowercase hex, the first 8 bytes of",
+    "H(str(\"dust.witness-key.v0\") ‖ publicKey) (the Writing Record format, https://dust.md/spec/record/v0);",
+    "publicKey is standard base64 of the raw 32-byte Ed25519 key; backend is \"staging\" or \"prod\". A",
+    "checker trusts only the entries of the backend whose shares it checks: real shares carry prod's",
+    "notes, and staging is a test witness; nothing it signs is a real share's, and a checker of real",
+    "shares trusts none of its keys. Checkers ignore any other field in an entry,",
+    "so one can be added later (a revocation date, say) without breaking a shipped checker. A",
+    "rotated-out key stays here forever, so notes it signed keep verifying. Public halves only."
+  ],
+  "version": 0,
+  "keys": [
+    {
+      "keyId": "6dc0735f43c5455e",
+      "publicKey": "CEwzRZZjJ4eYdBS5WpCRQw4+m/JoJ59rMMPM9A5U/VE=",
+      "backend": "staging"
+    },
+    {
+      "keyId": "072b0ef65f817225",
+      "publicKey": "vLd4njGWxTVw7RNjyxdEYvFOG0yhjLVeGocUI2IGYBk=",
+      "backend": "staging"
+    },
+    {
+      "keyId": "5b79d6a6cb99bb88",
+      "publicKey": "RR3aPvMeBRkayGUKaB+w0iN+jRTQmrg7ubGOgNWAmeA=",
+      "backend": "prod"
+    },
+    {
+      "keyId": "a824837ed2a3031b",
+      "publicKey": "7cJUBI45E7JujEPVgaRJQdzkEXEuRXuaPbMnTCugwIY=",
+      "backend": "prod"
+    }
+  ]
+}
